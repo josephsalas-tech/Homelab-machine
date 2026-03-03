@@ -19,7 +19,8 @@ This homelab serves as the foundation for:
 
 ## Physical Infrastructure
 
-![Homelab Machine](images/homelab-machine.jpg)
+![homelab machine](https://github.com/user-attachments/assets/30b1acc5-23f6-4d1e-bed2-81a42bb87cbf)
+
 
 **Host System:**
 - Dedicated desktop hardware
@@ -28,11 +29,10 @@ This homelab serves as the foundation for:
 
 The system is intentionally separated from standard user devices to simulate production-style server infrastructure.
 
----
 
 ## Virtualization Platform – Proxmox VE
 
-![Proxmox Dashboard](images/proxmox-dashboard.png)
+---<img width="1913" height="906" alt="proxmox dashboard" src="https://github.com/user-attachments/assets/7d9ded39-0159-44dc-aea3-9fce5e33a337" />
 
 Proxmox VE is used as the centralized virtualization platform for all lab environments.
 
